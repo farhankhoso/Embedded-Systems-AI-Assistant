@@ -1,0 +1,21 @@
+id,question,answer,category
+1,Why is my Arduino not powering on?,Check if the USB cable is working and properly connected. Ensure the board's power LED is on. If using external power verify the voltage is within range (5V or 7–12V via barrel jack). Try another cable or port.,hardware
+2,Why is my LED not blinking?,"This is usually due to incorrect pin configuration. Ensure you have set pinMode(pin, OUTPUT) in your code and that the LED is connected to the correct pin with a resistor.",gpio
+3,Why is my sensor giving constant 0 values?,"Check wiring connections (VCC, GND, signal). Ensure the correct pin is used in code. Verify that the sensor is powered and compatible with the voltage level.",sensors
+4,Why is my microcontroller resetting randomly?,Random resets are often caused by unstable power supply or voltage drops. Use a regulated power source and add decoupling capacitors near the microcontroller.,power
+5,Why is serial monitor not showing output?,Ensure Serial.begin() is initialized with correct baud rate. Match baud rate in Serial Monitor. Check correct COM port and cable connection.,debugging
+6,Why is my PWM output not working?,Make sure the selected pin supports PWM. Verify analogWrite() is used correctly and that no conflicting libraries are affecting the timer.,pwm
+7,Why is my I2C device not detected?,Check SDA and SCL connections. Verify pull-up resistors are present. Ensure correct device address is used and run an I2C scanner sketch.,communication
+8,Why is my SPI communication failing?,"Check MOSI, MISO, SCK, and CS connections. Ensure correct SPI mode and clock settings. Verify that only one device is active on the bus at a time.",communication
+9,Why is my UART communication not working?,Ensure TX and RX pins are not swapped. Match baud rates on both devices. Check for proper grounding between devices.,communication
+10,Why is my microcontroller overheating?,Overheating is caused by excessive voltage or current draw. Ensure voltage is within limits and avoid powering heavy loads directly from GPIO pins.,power
+11,Why is my button not responding?,Check if the button is connected properly with pull-up or pull-down resistor. Ensure pinMode is set to INPUT or INPUT_PULLUP.,gpio
+12,Why is my analog sensor noisy?,Noise can be caused by electrical interference. Use filtering techniques like averaging or add capacitors to stabilize the signal.,sensors
+13,Why is my program not uploading?,Check correct board and port selection in IDE. Ensure drivers are installed. Try pressing reset button during upload.,debugging
+14,Why is my ESP32 not connecting to WiFi?,Check SSID and password. Ensure correct WiFi mode is set. Verify signal strength and that the network supports 2.4GHz.,connectivity
+15,Why is my LCD not displaying anything?,Check wiring connections and contrast settings. Ensure correct library initialization and I2C address if applicable.,display
+16,Why is my motor not running?,Check power supply to motor driver. Ensure control signals are correctly connected. Verify that current requirements are met.,actuators
+17,Why is my ADC giving incorrect values?,Check reference voltage settings. Ensure proper scaling and calibration. Avoid noisy power supply.,adc
+18,Why is my microcontroller not detected by PC?,Try a different USB cable or port. Install necessary drivers. Check if the board is damaged.,hardware
+19,Why is my code running slower than expected?,This may be due to blocking delays or inefficient loops. Use interrupts or optimize logic.,performance
+20,Why is my project working intermittently?,"Loose connections, unstable power, or timing issues can cause intermittent behavior. Check all connections and stabilize supply.",debugging
