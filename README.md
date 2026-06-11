@@ -52,8 +52,8 @@ rag-microcontroller-chatbot/
 **1. Clone and install dependencies**
 
 ```bash
-git clone <repo-url>
-cd rag-microcontroller-chatbot
+git clone https://github.com/farhankhoso/Embedded-Systems-AI-Assistant
+cd Embedded-Systems-AI-Assistant
 uv sync                        # or: pip install -r requirements.txt
 ```
 
